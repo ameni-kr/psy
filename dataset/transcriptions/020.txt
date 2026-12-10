@@ -1,0 +1,12 @@
+Psychiatre : Aslema. Comment allez-vous depuis la dernière fois ?
+Patient : Aslema docteur. Hamdoulleh, behi aktar. Nnam 6 sa3at taw.
+Psychiatre : Et l'humeur ?
+Patient : Moins triste. Nokhrej ma3a jarti nemchi chwaya.
+Psychiatre : Vous prenez bien la sertraline ?
+Patient : Ey, kol sbeh, ma nensech.
+Psychiatre : Des effets secondaires ?
+Patient : Chwaya bouche sèche, w mara mara nhess b dokha khfifa. Ama mouch barcha.
+Psychiatre : Ce sont des effets courants, ils diminuent avec le temps. Votre évolution est bonne. Je maintiens le même traitement : sertraline, cinquante milligrammes le matin, pendant trois mois supplémentaires.
+Psychiatre : Buvez de l'eau régulièrement. Si les vertiges augmentent, appelez-moi.
+Patient : Behi docteur.
+Psychiatre : Je vous revois dans six semaines.

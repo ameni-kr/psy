@@ -1,0 +1,26 @@
+{
+  "motif_consultation": "Crises d'angoisse brutales, 3 en un mois",
+  "symptomes": [
+    "palpitations",
+    "essoufflement",
+    "peur de mourir pendant les crises",
+    "crises de 10 à 15 minutes",
+    "peur d'une nouvelle crise",
+    "évitement des grands magasins et de la conduite en solitaire"
+  ],
+  "etat_emotionnel": "anxieux",
+  "antecedents": [
+    "bilan cardiologique normal (électrocardiogramme et échographie)",
+    "aucun antécédent psychiatrique",
+    "ancien fumeur, arrêt il y a 1 an"
+  ],
+  "evaluation": "Trouble panique avec début d'évitement",
+  "prescription": [
+    {
+      "medicament": "Sertraline",
+      "dose": "25 mg le matin pendant 7 jours, puis 50 mg le matin",
+      "duree": "réévaluation à 6 semaines"
+    }
+  ],
+  "plan_suivi": "Thérapie cognitivo-comportementale recommandée, éviter les excitants, revoir dans 2 semaines"
+}

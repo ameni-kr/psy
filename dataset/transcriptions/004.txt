@@ -1,0 +1,14 @@
+Psychiatre : Bonjour Yasmine. Qu'est-ce qui ne va pas ?
+Patient : Bonjour docteur. Les examens commencent dans trois semaines et je suis très stressée, barcha.
+Psychiatre : Qu'est-ce que vous ressentez exactement ?
+Patient : J'ai mal au ventre, le cœur qui bat fort, et quand j'ouvre mon cours, j'ai un trou de mémoire.
+Psychiatre : Et le sommeil ?
+Patient : Je dors quatre heures par nuit. Je pense tout le temps que je vais échouer.
+Psychiatre : Vous êtes en quelle année ?
+Patient : Deuxième année de médecine à Sfax. Hamdoulleh, jusqu'ici j'ai toujours réussi.
+Psychiatre : Avez-vous déjà consulté pour de l'anxiété ?
+Patient : Non, jamais. Je suis juste stressée avant les examens.
+Psychiatre : Ce que vous décrivez est une anxiété de performance. Je ne vous prescris pas de médicament.
+Psychiatre : Je vous conseille de faire un planning de révision réaliste, de dormir au moins sept heures et de pratiquer des exercices de respiration avant de réviser.
+Patient : D'accord, je vais essayer.
+Psychiatre : Je vous revois un mois après les examens, ou avant si les symptômes s'aggravent.

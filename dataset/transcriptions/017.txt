@@ -1,0 +1,14 @@
+Psychiatre : Aslema. 3lach jitni lyoum ?
+Patient : Aslema docteur. El bac 9rib w ana khayef barcha. Ma na3rafch nrakkez.
+Psychiatre : Qu'est-ce que vous ressentez avant de réviser ?
+Patient : Galbi ydo9 bil 9wi. Kif n7il el cours, nensa kol chay.
+Psychiatre : Et le sommeil, l'appétit ?
+Patient : Nor9od 4 sa3at barka w zid ma nakelch barcha.
+Psychiatre : Avez-vous déjà eu des moments d'anxiété avant ?
+Patient : Chwaya, 9bal el contrôles. Mouch kima taw.
+Psychiatre : Vos parents vous mettent la pression ?
+Patient : Ey, baba yetlob menni moyenne 3alya w yheb nkoun médecin.
+Psychiatre : Ce que vous décrivez est une anxiété de performance. Je ne vous prescris pas de médicament.
+Psychiatre : Je vous conseille de faire un planning de révision, de dormir au moins sept heures et de faire des pauses de respiration. Je souhaite aussi parler avec vos parents.
+Patient : Behi docteur.
+Psychiatre : Je vous revois dans trois semaines, ou avant si ça s'aggrave.

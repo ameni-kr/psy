@@ -1,0 +1,18 @@
+{
+  "motif_consultation": "Stress important au travail depuis environ 1 mois",
+  "symptomes": [
+    "palpitations",
+    "difficulté de concentration",
+    "maux de tête",
+    "sommeil perturbé avec réveils nocturnes",
+    "ruminations liées au travail la nuit"
+  ],
+  "etat_emotionnel": "stressé",
+  "antecedents": [
+    "première consultation psychiatrique",
+    "nouveau projet professionnel avec forte pression de la part du chef"
+  ],
+  "evaluation": "Trouble anxieux lié au stress professionnel",
+  "prescription": [],
+  "plan_suivi": "Exercices de respiration, marche de 30 minutes par jour, limiter le café, revoir dans 2 semaines"
+}

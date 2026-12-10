@@ -1,0 +1,15 @@
+Psychiatre : Bonjour monsieur. Racontez-moi ce qui s'est passé.
+Patient : Bonjour docteur. Depuis un mois, j'ai eu trois crises. La première fois, j'étais au supermarché. Le cœur s'est emballé, je n'arrivais plus à respirer, j'ai cru que j'allais mourir.
+Psychiatre : Combien de temps durent ces crises ?
+Patient : Environ dix à quinze minutes. Après, je suis épuisé et j'ai peur que ça recommence.
+Psychiatre : Avez-vous fait un bilan médical ?
+Patient : Oui, chez un cardiologue. L'électrocardiogramme et l'échographie étaient normaux.
+Psychiatre : Est-ce que cela change votre vie quotidienne ?
+Patient : Je n'ose plus aller dans les grands magasins. J'évite aussi de conduire seul.
+Psychiatre : Avez-vous des antécédents psychiatriques ?
+Patient : Non. J'ai arrêté de fumer il y a un an, c'est tout.
+Psychiatre : Ce que vous décrivez correspond à un trouble panique avec début d'évitement.
+Psychiatre : Je vous prescris de la sertraline. Vingt-cinq milligrammes le matin pendant sept jours, puis cinquante milligrammes le matin. Nous ferons le point à six semaines.
+Psychiatre : Je vous recommande aussi une thérapie cognitivo-comportementale. Et évitez les excitants, comme le café en grande quantité.
+Patient : D'accord, docteur.
+Psychiatre : Je vous revois dans deux semaines pour voir comment vous supportez le traitement.

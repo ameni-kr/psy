@@ -1,0 +1,15 @@
+Psychiatre : Bonjour madame. Félicitations pour votre bébé. Comment vous sentez-vous ?
+Patient : Merci. Pas très bien. Mon bébé a trois mois et je pleure souvent sans raison.
+Psychiatre : Depuis quand ?
+Patient : Depuis environ deux mois. Je me sens coupable de ne pas être heureuse comme je devrais l'être.
+Psychiatre : Comment se passent les nuits ?
+Patient : Le bébé se réveille souvent, mais même quand il dort, je n'arrive pas à me reposer.
+Psychiatre : Êtes-vous aidée à la maison ?
+Patient : Mon mari travaille beaucoup. Ma mère vient parfois.
+Psychiatre : Avez-vous des pensées inquiétantes concernant votre bébé ?
+Patient : Non, je l'aime. Je veux simplement dormir et ne plus pleurer.
+Psychiatre : Avez-vous déjà fait une dépression ?
+Patient : Non, jamais.
+Psychiatre : Ce que vous décrivez ressemble à un état dépressif léger du post-partum.
+Psychiatre : Je ne vous prescris pas de médicament pour l'instant. Je vous propose des séances de soutien psychologique.
+Psychiatre : Parlez à votre mari pour qu'il s'occupe du bébé une nuit sur deux. Je vous revois dans deux semaines.

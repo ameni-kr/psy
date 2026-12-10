@@ -1,0 +1,16 @@
+Psychiatre : Aslema, labes ? Chnowa el mochkla ?
+Patient : Aslema docteur. Taw 3andi chhar w ana stressé barcha fil khedma. Galbi yedhrab bsur3a w ma nrakkezch.
+Psychiatre : D'accord. Quand est-ce que ça arrive ? Tous les jours ?
+Patient : Kol nhar, surtout fil sbeh quand j'arrive au bureau. Rassi yoûjaâni zeda.
+Psychiatre : Et le sommeil, vous dormez bien ?
+Patient : La, ma nnamch behi. Nsahar nfakker fil khedma, w nest9ez barcha marrat fil layl.
+Psychiatre : Qu'est-ce qui a changé au travail ?
+Patient : 3tawni projet jdid, w el chef yetlob menni barcha. Ana ingénieur.
+Psychiatre : Avez-vous des idées noires ?
+Patient : La, hamdoulleh. Mouch lel darja hedhi.
+Psychiatre : Avez-vous déjà vu un psychiatre ?
+Patient : La, hethi awel marra.
+Psychiatre : Behi. Ce que vous décrivez est un trouble anxieux lié au stress du travail. Je ne vous prescris pas de médicament pour le moment.
+Psychiatre : Je vous conseille de faire des exercices de respiration, de marcher trente minutes par jour et de limiter le café.
+Patient : Behi docteur, ya3tik essaha.
+Psychiatre : Je vous revois dans deux semaines.

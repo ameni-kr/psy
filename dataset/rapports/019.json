@@ -1,0 +1,21 @@
+{
+  "motif_consultation": "3 crises d'angoisse brutales au cours du dernier mois",
+  "symptomes": [
+    "palpitations",
+    "difficulté à respirer",
+    "peur de mourir pendant les crises",
+    "crises de 10 à 15 minutes",
+    "fatigue après les crises",
+    "peur d'une nouvelle crise",
+    "évitement des cafés et des supermarchés en solitaire"
+  ],
+  "etat_emotionnel": "anxieux",
+  "antecedents": [
+    "bilan cardiologique normal (électrocardiogramme et échographie)",
+    "aucun antécédent psychiatrique",
+    "4 à 5 cafés par jour"
+  ],
+  "evaluation": "Trouble panique avec début d'évitement",
+  "prescription": [],
+  "plan_suivi": "Thérapie cognitivo-comportementale, réduire fortement le café, revoir dans 2 semaines"
+}

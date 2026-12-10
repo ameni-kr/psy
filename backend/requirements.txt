@@ -1,0 +1,13 @@
+# Dépendances Python du backend à définir selon les services utilisés.
+# backend/requirements.txt
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+sqlalchemy==2.0.35
+pydantic==2.9.2
+pydantic-settings==2.5.2
+python-multipart==0.0.12
+faster-whisper==1.0.3
+requests==2.32.3
+fpdf2==2.8.1
+jiwer==3.0.4
+python-dotenv==1.0.1

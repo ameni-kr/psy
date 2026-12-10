@@ -1,0 +1,193 @@
+[
+  {
+    "id": "001",
+    "code_patient": "P001",
+    "titre": "Insomnie et anxiété liées au travail (sans prescription)",
+    "dialogue": [
+      ["Psychiatre", "Bonjour, installez-vous. Qu'est-ce qui vous amène aujourd'hui ?"],
+      ["Patient", "Bonjour docteur. Je dors très mal depuis environ deux mois. Je me réveille plusieurs fois la nuit et je n'arrive plus à me rendormir."],
+      ["Psychiatre", "D'accord. Et pendant la journée, comment vous sentez-vous ?"],
+      ["Patient", "Très fatigué. Au travail, j'ai le cœur qui bat vite et je suis irritable avec mes collègues."],
+      ["Psychiatre", "Que s'est-il passé au travail ces derniers mois ?"],
+      ["Patient", "On m'a confié la direction d'un projet important, avec des délais très serrés. Je pense au travail même le soir."],
+      ["Psychiatre", "Avez-vous déjà eu des difficultés de ce type auparavant ?"],
+      ["Patient", "Il y a deux ans, j'ai fait une période de déprime après un déménagement, mais je n'ai pas été suivi."],
+      ["Psychiatre", "Consommez-vous du café ou d'autres excitants ?"],
+      ["Patient", "Quatre ou cinq cafés par jour."],
+      ["Psychiatre", "Avez-vous des idées noires en ce moment ?"],
+      ["Patient", "Non, pas du tout. Je suis juste épuisé."],
+      ["Psychiatre", "Je vous sens tendu. Ce que vous décrivez ressemble à un trouble anxieux lié au stress professionnel."],
+      ["Psychiatre", "Je vous conseille de réduire le café après midi et de faire des exercices de respiration le soir. Je ne vous prescris pas de médicament pour le moment."],
+      ["Patient", "D'accord, merci docteur."],
+      ["Psychiatre", "Nous nous revoyons dans deux semaines pour faire le point."]
+    ],
+    "rapport": {
+      "motif_consultation": "Troubles du sommeil depuis environ 2 mois",
+      "symptomes": ["réveils nocturnes avec difficulté à se rendormir", "fatigue", "palpitations au travail", "irritabilité", "ruminations liées au travail"],
+      "etat_emotionnel": "tendu",
+      "antecedents": ["période de déprime il y a 2 ans après un déménagement, sans suivi"],
+      "evaluation": "Trouble anxieux lié au stress professionnel",
+      "prescription": [],
+      "plan_suivi": "Réduire le café après midi, exercices de respiration le soir, revoir dans 2 semaines"
+    }
+  },
+  {
+    "id": "002",
+    "code_patient": "P002",
+    "titre": "Épisode dépressif léger (avec prescription)",
+    "dialogue": [
+      ["Psychiatre", "Bonjour madame. Dites-moi ce qui vous amène."],
+      ["Patient", "Bonjour docteur. Depuis trois mois, je n'ai plus goût à rien. Je suis triste presque tous les jours."],
+      ["Psychiatre", "Et votre appétit, votre sommeil ?"],
+      ["Patient", "Je mange beaucoup moins, et je me réveille très tôt le matin, vers quatre heures, sans pouvoir me rendormir."],
+      ["Psychiatre", "Comment se passe votre travail ?"],
+      ["Patient", "Je suis enseignante. J'ai du mal à me concentrer et je me sens fatiguée dès le matin."],
+      ["Psychiatre", "Y a-t-il eu un événement particulier ces derniers mois ?"],
+      ["Patient", "Ma fille est partie étudier dans une autre ville. La maison est devenue très silencieuse."],
+      ["Psychiatre", "Avez-vous des antécédents de dépression dans votre famille ?"],
+      ["Patient", "Oui, ma mère a fait une dépression il y a longtemps. Moi, je n'ai jamais été suivie."],
+      ["Psychiatre", "Avez-vous des idées noires ?"],
+      ["Patient", "Non, mais je me sens vide."],
+      ["Psychiatre", "Je vous sens abattue, mais vous parlez bien. Ce que vous décrivez correspond à un épisode dépressif d'intensité légère."],
+      ["Psychiatre", "Je vous prescris de l'escitalopram, dix milligrammes, un comprimé le matin, pendant six semaines. Nous réévaluerons ensuite."],
+      ["Psychiatre", "Les premiers jours, vous pouvez avoir des nausées ou un peu de somnolence. Je vous recommande aussi une psychothérapie."],
+      ["Patient", "D'accord, je vais essayer."],
+      ["Psychiatre", "Je vous revois dans trois semaines pour vérifier comment vous tolérez le traitement."]
+    ],
+    "rapport": {
+      "motif_consultation": "Tristesse et perte d'intérêt depuis 3 mois",
+      "symptomes": ["tristesse presque quotidienne", "perte d'intérêt", "baisse de l'appétit", "réveil précoce vers 4 h", "difficultés de concentration", "fatigue matinale", "sentiment de vide"],
+      "etat_emotionnel": "abattu",
+      "antecedents": ["dépression chez la mère", "aucun suivi psychiatrique personnel antérieur"],
+      "evaluation": "Épisode dépressif d'intensité légère",
+      "prescription": [
+        {"medicament": "Escitalopram", "dose": "10 mg, un comprimé le matin", "duree": "6 semaines, puis réévaluation"}
+      ],
+      "plan_suivi": "Psychothérapie recommandée, effets indésirables possibles au début (nausées, somnolence), revoir dans 3 semaines"
+    }
+  },
+  {
+    "id": "003",
+    "code_patient": "P003",
+    "titre": "Deuil (sans prescription)",
+    "dialogue": [
+      ["Psychiatre", "Bonjour monsieur. Je vous écoute."],
+      ["Patient", "Bonjour docteur. Ma femme est décédée il y a quatre mois. Je n'arrive pas à remonter la pente."],
+      ["Psychiatre", "Je suis désolé pour votre perte. Comment vivez-vous ces jours-ci ?"],
+      ["Patient", "Je pleure souvent, surtout le soir. Je dors mal et je mange peu."],
+      ["Psychiatre", "Voyez-vous encore vos proches, vos amis ?"],
+      ["Patient", "Moins qu'avant. Je reste souvent seul à la maison. Mes enfants m'appellent, mais je n'ai pas envie de parler."],
+      ["Psychiatre", "Continuez-vous à vous occuper de vous et à sortir un peu ?"],
+      ["Patient", "Je vais à la mosquée le vendredi, c'est tout."],
+      ["Psychiatre", "Avez-vous déjà eu des problèmes psychologiques avant ce décès ?"],
+      ["Patient", "Non, jamais. J'ai seulement de la tension, que je soigne."],
+      ["Psychiatre", "Ce que vous vivez est une réaction de deuil normale. Je ne vois pas de signe de dépression sévère."],
+      ["Psychiatre", "Je ne vous prescris pas de médicament. Je vous propose une psychothérapie de soutien et un groupe de parole pour personnes endeuillées."],
+      ["Patient", "Je veux bien essayer."],
+      ["Psychiatre", "Essayez aussi de voir vos enfants régulièrement. Je vous revois dans deux semaines."]
+    ],
+    "rapport": {
+      "motif_consultation": "Difficulté à surmonter le décès de son épouse il y a 4 mois",
+      "symptomes": ["pleurs fréquents, surtout le soir", "troubles du sommeil", "baisse de l'appétit", "isolement social"],
+      "etat_emotionnel": "triste",
+      "antecedents": ["aucun problème psychologique antérieur", "hypertension suivie par ailleurs"],
+      "evaluation": "Réaction de deuil normale, sans signe de dépression sévère",
+      "prescription": [],
+      "plan_suivi": "Psychothérapie de soutien, groupe de parole, voir régulièrement ses enfants, revoir dans 2 semaines"
+    }
+  },
+  {
+    "id": "004",
+    "code_patient": "P004",
+    "langue": "tn",
+    "titre": "Stress des examens, mélange français/dialecte tunisien (sans prescription)",
+    "dialogue": [
+      ["Psychiatre", "Bonjour Yasmine. Qu'est-ce qui ne va pas ?"],
+      ["Patient", "Bonjour docteur. Les examens commencent dans trois semaines et je suis très stressée, barcha."],
+      ["Psychiatre", "Qu'est-ce que vous ressentez exactement ?"],
+      ["Patient", "J'ai mal au ventre, le cœur qui bat fort, et quand j'ouvre mon cours, j'ai un trou de mémoire."],
+      ["Psychiatre", "Et le sommeil ?"],
+      ["Patient", "Je dors quatre heures par nuit. Je pense tout le temps que je vais échouer."],
+      ["Psychiatre", "Vous êtes en quelle année ?"],
+      ["Patient", "Deuxième année de médecine à Sfax. Hamdoulleh, jusqu'ici j'ai toujours réussi."],
+      ["Psychiatre", "Avez-vous déjà consulté pour de l'anxiété ?"],
+      ["Patient", "Non, jamais. Je suis juste stressée avant les examens."],
+      ["Psychiatre", "Ce que vous décrivez est une anxiété de performance. Je ne vous prescris pas de médicament."],
+      ["Psychiatre", "Je vous conseille de faire un planning de révision réaliste, de dormir au moins sept heures et de pratiquer des exercices de respiration avant de réviser."],
+      ["Patient", "D'accord, je vais essayer."],
+      ["Psychiatre", "Je vous revois un mois après les examens, ou avant si les symptômes s'aggravent."]
+    ],
+    "rapport": {
+      "motif_consultation": "Stress important avant les examens qui commencent dans 3 semaines",
+      "symptomes": ["douleurs abdominales", "palpitations", "trous de mémoire à la révision", "sommeil limité à 4 heures par nuit", "peur d'échouer"],
+      "etat_emotionnel": "stressé",
+      "antecedents": ["aucune consultation antérieure pour anxiété"],
+      "evaluation": "Anxiété de performance",
+      "prescription": [],
+      "plan_suivi": "Planning de révision réaliste, dormir au moins 7 heures, exercices de respiration avant de réviser, revoir 1 mois après les examens ou avant si aggravation"
+    }
+  },
+  {
+    "id": "005",
+    "code_patient": "P005",
+    "titre": "Trouble panique (avec prescription)",
+    "dialogue": [
+      ["Psychiatre", "Bonjour monsieur. Racontez-moi ce qui s'est passé."],
+      ["Patient", "Bonjour docteur. Depuis un mois, j'ai eu trois crises. La première fois, j'étais au supermarché. Le cœur s'est emballé, je n'arrivais plus à respirer, j'ai cru que j'allais mourir."],
+      ["Psychiatre", "Combien de temps durent ces crises ?"],
+      ["Patient", "Environ dix à quinze minutes. Après, je suis épuisé et j'ai peur que ça recommence."],
+      ["Psychiatre", "Avez-vous fait un bilan médical ?"],
+      ["Patient", "Oui, chez un cardiologue. L'électrocardiogramme et l'échographie étaient normaux."],
+      ["Psychiatre", "Est-ce que cela change votre vie quotidienne ?"],
+      ["Patient", "Je n'ose plus aller dans les grands magasins. J'évite aussi de conduire seul."],
+      ["Psychiatre", "Avez-vous des antécédents psychiatriques ?"],
+      ["Patient", "Non. J'ai arrêté de fumer il y a un an, c'est tout."],
+      ["Psychiatre", "Ce que vous décrivez correspond à un trouble panique avec début d'évitement."],
+      ["Psychiatre", "Je vous prescris de la sertraline. Vingt-cinq milligrammes le matin pendant sept jours, puis cinquante milligrammes le matin. Nous ferons le point à six semaines."],
+      ["Psychiatre", "Je vous recommande aussi une thérapie cognitivo-comportementale. Et évitez les excitants, comme le café en grande quantité."],
+      ["Patient", "D'accord, docteur."],
+      ["Psychiatre", "Je vous revois dans deux semaines pour voir comment vous supportez le traitement."]
+    ],
+    "rapport": {
+      "motif_consultation": "Crises d'angoisse brutales, 3 en un mois",
+      "symptomes": ["palpitations", "essoufflement", "peur de mourir pendant les crises", "crises de 10 à 15 minutes", "peur d'une nouvelle crise", "évitement des grands magasins et de la conduite en solitaire"],
+      "etat_emotionnel": "anxieux",
+      "antecedents": ["bilan cardiologique normal (électrocardiogramme et échographie)", "aucun antécédent psychiatrique", "ancien fumeur, arrêt il y a 1 an"],
+      "evaluation": "Trouble panique avec début d'évitement",
+      "prescription": [
+        {"medicament": "Sertraline", "dose": "25 mg le matin pendant 7 jours, puis 50 mg le matin", "duree": "réévaluation à 6 semaines"}
+      ],
+      "plan_suivi": "Thérapie cognitivo-comportementale recommandée, éviter les excitants, revoir dans 2 semaines"
+    }
+  },
+  {
+    "id": "006",
+    "code_patient": "P006",
+    "titre": "Consultation de suivi, poursuite du traitement",
+    "dialogue": [
+      ["Psychiatre", "Bonjour madame. Comment allez-vous depuis la dernière fois ?"],
+      ["Patient", "Bonjour docteur. Je vais mieux. Je dors presque normalement maintenant."],
+      ["Psychiatre", "Et votre humeur ?"],
+      ["Patient", "Moins triste. Je recommence à sortir marcher avec ma voisine. Mais je reste un peu fatiguée l'après-midi."],
+      ["Psychiatre", "Avez-vous eu des effets secondaires avec l'escitalopram ?"],
+      ["Patient", "Quelques nausées les premiers jours, mais c'est passé."],
+      ["Psychiatre", "Prenez-vous bien votre comprimé tous les matins ?"],
+      ["Patient", "Oui, sans oubli."],
+      ["Psychiatre", "Votre évolution est bonne. Je garde exactement le même traitement : escitalopram dix milligrammes, un comprimé le matin, pendant trois mois supplémentaires."],
+      ["Psychiatre", "Continuez les marches, c'est très bénéfique. Pour la fatigue de l'après-midi, essayez de faire une courte pause à midi."],
+      ["Patient", "D'accord."],
+      ["Psychiatre", "Je vous revois dans six semaines."]
+    ],
+    "rapport": {
+      "motif_consultation": "Consultation de suivi après début de traitement antidépresseur",
+      "symptomes": ["fatigue l'après-midi persistante", "nausées initiales résolues"],
+      "etat_emotionnel": "amélioré, moins triste",
+      "antecedents": ["traitement par escitalopram en cours"],
+      "evaluation": "Bonne évolution sous traitement",
+      "prescription": [
+        {"medicament": "Escitalopram", "dose": "10 mg, un comprimé le matin", "duree": "3 mois supplémentaires (poursuite, sans changement de dose)"}
+      ],
+      "plan_suivi": "Continuer les marches, courte pause à midi, revoir dans 6 semaines"
+    }
+  }
+]

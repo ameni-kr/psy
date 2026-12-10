@@ -1,0 +1,26 @@
+{
+  "motif_consultation": "Lavages de mains répétés et vérifications depuis environ 8 mois",
+  "symptomes": [
+    "lavage des mains des dizaines de fois par jour",
+    "mains abîmées",
+    "peur des microbes",
+    "vérifications répétées de la porte et du gaz",
+    "rituels recommencés depuis le début si interrompus",
+    "rituels d'environ 2 heures par jour",
+    "retards au travail"
+  ],
+  "etat_emotionnel": "non mentionné",
+  "antecedents": [
+    "aucun antécédent psychiatrique",
+    "père décrit comme très maniaque, jamais soigné"
+  ],
+  "evaluation": "Trouble obsessionnel compulsif",
+  "prescription": [
+    {
+      "medicament": "Fluoxétine",
+      "dose": "20 mg le matin",
+      "duree": "8 semaines"
+    }
+  ],
+  "plan_suivi": "Thérapie cognitivo-comportementale avec exposition et prévention de la réponse, effets du traitement retardés, revoir dans 4 semaines"
+}

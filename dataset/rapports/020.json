@@ -1,0 +1,20 @@
+{
+  "motif_consultation": "Consultation de suivi sous traitement antidépresseur",
+  "symptomes": [
+    "bouche sèche",
+    "légers vertiges occasionnels"
+  ],
+  "etat_emotionnel": "amélioré, moins triste",
+  "antecedents": [
+    "traitement par sertraline en cours"
+  ],
+  "evaluation": "Bonne évolution sous traitement",
+  "prescription": [
+    {
+      "medicament": "Sertraline",
+      "dose": "50 mg le matin",
+      "duree": "3 mois supplémentaires (poursuite, sans changement de dose)"
+    }
+  ],
+  "plan_suivi": "Boire de l'eau régulièrement, appeler si les vertiges augmentent, revoir dans 6 semaines"
+}

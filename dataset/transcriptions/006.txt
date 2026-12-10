@@ -1,0 +1,12 @@
+Psychiatre : Bonjour madame. Comment allez-vous depuis la dernière fois ?
+Patient : Bonjour docteur. Je vais mieux. Je dors presque normalement maintenant.
+Psychiatre : Et votre humeur ?
+Patient : Moins triste. Je recommence à sortir marcher avec ma voisine. Mais je reste un peu fatiguée l'après-midi.
+Psychiatre : Avez-vous eu des effets secondaires avec l'escitalopram ?
+Patient : Quelques nausées les premiers jours, mais c'est passé.
+Psychiatre : Prenez-vous bien votre comprimé tous les matins ?
+Patient : Oui, sans oubli.
+Psychiatre : Votre évolution est bonne. Je garde exactement le même traitement : escitalopram dix milligrammes, un comprimé le matin, pendant trois mois supplémentaires.
+Psychiatre : Continuez les marches, c'est très bénéfique. Pour la fatigue de l'après-midi, essayez de faire une courte pause à midi.
+Patient : D'accord.
+Psychiatre : Je vous revois dans six semaines.

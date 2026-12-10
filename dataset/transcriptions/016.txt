@@ -1,0 +1,16 @@
+Psychiatre : Aslema madame. Chnowa el hal ?
+Patient : Mouch behya docteur. Men thletha chhour ana hazina w ma 3andich nafs lil makla.
+Psychiatre : Et pour dormir ?
+Patient : N9oum bakri barcha w ma nrajja3ch nor9d.
+Psychiatre : Comment vous sentez-vous pendant la journée ?
+Patient : Taa3ba barcha. Ma na3melch 7ata 7aja fil dar. Nebki barcha.
+Psychiatre : Y a-t-il eu un événement difficile récemment ?
+Patient : La, mafamma chay mou3ayyen. Ama ana wahdi fil dar tout la journée.
+Psychiatre : Avez-vous des antécédents de dépression ?
+Patient : La, jamais. Ama okhti kenet 3andha dépression.
+Psychiatre : Des idées noires ?
+Patient : La, hamdoulleh.
+Psychiatre : Ce que vous décrivez correspond à un épisode dépressif léger. Je vous prescris de la sertraline, cinquante milligrammes le matin, pendant six semaines.
+Psychiatre : Les premiers jours, vous pouvez avoir un peu de nausées. Je vous recommande aussi de sortir marcher un peu chaque jour.
+Patient : Behi docteur.
+Psychiatre : Je vous revois dans trois semaines.

@@ -1,0 +1,20 @@
+{
+  "motif_consultation": "Difficulté à parler en public, anxiété dans les situations sociales",
+  "symptomes": [
+    "rougissement",
+    "tremblements",
+    "blocage de la voix",
+    "évitement des cours avec exposés",
+    "évitement du téléphone et de commander au café",
+    "peur d'être jugé",
+    "insomnie la veille des exposés"
+  ],
+  "etat_emotionnel": "anxieux",
+  "antecedents": [
+    "aucune consultation antérieure",
+    "aucun médicament en cours"
+  ],
+  "evaluation": "Phobie sociale",
+  "prescription": [],
+  "plan_suivi": "Thérapie cognitivo-comportementale avec exposition progressive, commander seul au café cette semaine, revoir dans 3 semaines"
+}

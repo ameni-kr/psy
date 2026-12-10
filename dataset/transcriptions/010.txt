@@ -1,0 +1,15 @@
+Psychiatre : Bonjour. Nous sommes avec Adam, seize ans, et sa maman. Adam, qu'est-ce qui se passe ?
+Patient : Bonjour. Je n'arrive plus à aller au lycée. Le matin, j'ai mal au ventre et j'ai envie de vomir.
+Mère : Il a raté trois semaines de cours ce trimestre, docteur.
+Psychiatre : Adam, qu'est-ce qui te fait peur au lycée ?
+Patient : Les contrôles, surtout. Et quand le professeur m'interroge, j'ai l'impression que tout le monde me regarde.
+Psychiatre : Et à la maison, comment ça se passe ?
+Mère : Il reste dans sa chambre avec son téléphone. Il dort mal, il s'endort vers trois heures du matin.
+Psychiatre : Adam, est-ce que quelqu'un t'embête au lycée ?
+Patient : Non, personne.
+Psychiatre : Y a-t-il déjà eu des difficultés de ce genre ?
+Mère : Non, il a toujours été un bon élève, un peu timide.
+Psychiatre : Ce que vous décrivez ressemble à une anxiété scolaire avec refus d'aller à l'école.
+Psychiatre : Je ne donne pas de médicament pour l'instant. Je propose des séances de thérapie avec un retour progressif au lycée, et un coucher à heure fixe, sans téléphone dans la chambre.
+Mère : D'accord, nous allons essayer.
+Psychiatre : Je vous revois tous les deux dans deux semaines.

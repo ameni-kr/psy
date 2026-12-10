@@ -1,0 +1,17 @@
+{
+  "motif_consultation": "Stress important avant les examens qui commencent dans 3 semaines",
+  "symptomes": [
+    "douleurs abdominales",
+    "palpitations",
+    "trous de mémoire à la révision",
+    "sommeil limité à 4 heures par nuit",
+    "peur d'échouer"
+  ],
+  "etat_emotionnel": "stressé",
+  "antecedents": [
+    "aucune consultation antérieure pour anxiété"
+  ],
+  "evaluation": "Anxiété de performance",
+  "prescription": [],
+  "plan_suivi": "Planning de révision réaliste, dormir au moins 7 heures, exercices de respiration avant de réviser, revoir 1 mois après les examens ou avant si aggravation"
+}

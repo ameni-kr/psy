@@ -1,0 +1,14 @@
+Psychiatre : Aslema monsieur. Racontez-moi ce qui s'est passé.
+Patient : Aslema docteur. Fil chhar elli fet 3andi thleth crises. El louwla kenet fil café : galbi yedhrab, ma n9ouderch netnefes w khmamt bech nmout.
+Psychiatre : Combien de temps durent ces crises ?
+Patient : 10 wala 15 minutes. Ba3d nkoun taa3ban barcha w nkhaf teji marra okhra.
+Psychiatre : Avez-vous fait un bilan médical ?
+Patient : Ey, 3and el cardiologue. Tout était normal, el ECG w l'écho.
+Psychiatre : Est-ce que ça change votre vie ?
+Patient : Ey, ma 3adch nodkhol lil café wala lil supermarché wahdi.
+Psychiatre : Avez-vous des antécédents psychiatriques ?
+Patient : La. Ama nechrab 4 wala 5 cafés fil nhar.
+Psychiatre : Ce que vous décrivez correspond à un trouble panique avec début d'évitement. Je ne vous prescris pas de médicament pour le moment.
+Psychiatre : Je vous propose une thérapie cognitivo-comportementale, et de réduire fortement le café.
+Patient : Behi docteur.
+Psychiatre : Je vous revois dans deux semaines.

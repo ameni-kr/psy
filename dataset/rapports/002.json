@@ -1,0 +1,26 @@
+{
+  "motif_consultation": "Tristesse et perte d'intérêt depuis 3 mois",
+  "symptomes": [
+    "tristesse presque quotidienne",
+    "perte d'intérêt",
+    "baisse de l'appétit",
+    "réveil précoce vers 4 h",
+    "difficultés de concentration",
+    "fatigue matinale",
+    "sentiment de vide"
+  ],
+  "etat_emotionnel": "abattu",
+  "antecedents": [
+    "dépression chez la mère",
+    "aucun suivi psychiatrique personnel antérieur"
+  ],
+  "evaluation": "Épisode dépressif d'intensité légère",
+  "prescription": [
+    {
+      "medicament": "Escitalopram",
+      "dose": "10 mg, un comprimé le matin",
+      "duree": "6 semaines, puis réévaluation"
+    }
+  ],
+  "plan_suivi": "Psychothérapie recommandée, effets indésirables possibles au début (nausées, somnolence), revoir dans 3 semaines"
+}

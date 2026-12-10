@@ -1,0 +1,14 @@
+Psychiatre : Bonjour monsieur. Racontez-moi ce qui vous amène.
+Patient : Bonjour docteur. J'ai eu un accident de voiture il y a deux mois. Depuis, je ne peux plus conduire.
+Psychiatre : Que ressentez-vous quand vous essayez ?
+Patient : Mes mains tremblent, mon cœur s'emballe et je revois l'accident.
+Psychiatre : Le revoyez-vous à d'autres moments ?
+Patient : Oui, la nuit, en cauchemars. Je me réveille en sueur trois ou quatre fois par semaine.
+Psychiatre : Avez-vous été blessé ?
+Patient : Une fracture du poignet, qui est guérie. Mais je sursaute au moindre bruit de freinage.
+Psychiatre : Évitez-vous certaines situations ?
+Patient : Je ne prends plus la route où c'est arrivé et je demande à ma femme de me conduire.
+Psychiatre : Ce que vous décrivez correspond à un stress post-traumatique.
+Psychiatre : Je vous propose une thérapie spécialisée, par exemple l'EMDR. Pas de médicament pour l'instant.
+Patient : D'accord.
+Psychiatre : Je vous revois dans deux semaines pour commencer les séances.

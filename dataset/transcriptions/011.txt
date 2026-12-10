@@ -1,0 +1,13 @@
+Psychiatre : Bonjour monsieur. Qu'est-ce qui vous amène ?
+Patient : Bonjour docteur. Je prends du bromazépam tous les soirs depuis trois ans pour dormir, et je voudrais arrêter.
+Psychiatre : Quelle dose prenez-vous ?
+Patient : Six milligrammes, un comprimé le soir. Sans lui, je ne dors pas du tout.
+Psychiatre : Pourquoi voulez-vous arrêter ?
+Patient : Je suis plus fatigué le matin et j'oublie des choses. J'ai peur d'être dépendant.
+Psychiatre : Avez-vous déjà essayé d'arrêter ?
+Patient : Une fois, pendant une semaine. J'étais très nerveux et je n'ai pas dormi.
+Psychiatre : Votre corps s'est habitué au médicament, c'est une dépendance modérée. Il ne faut pas arrêter brutalement.
+Psychiatre : Pendant deux semaines, vous prendrez trois milligrammes le soir, c'est-à-dire un demi-comprimé. Ensuite nous réévaluerons avant l'arrêt complet.
+Psychiatre : Pour le sommeil, je vous conseille des heures de coucher régulières, pas d'écran dans l'heure qui précède, et pas de café l'après-midi.
+Patient : D'accord, merci.
+Psychiatre : Je vous revois dans deux semaines.

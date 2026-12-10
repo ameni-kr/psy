@@ -1,0 +1,19 @@
+{
+  "motif_consultation": "Impossibilité de conduire depuis un accident de voiture il y a 2 mois",
+  "symptomes": [
+    "tremblements des mains et palpitations à l'idée de conduire",
+    "reviviscences de l'accident",
+    "cauchemars avec réveils en sueur 3 à 4 fois par semaine",
+    "sursauts au bruit de freinage",
+    "évitement de la route de l'accident",
+    "se fait conduire par sa femme"
+  ],
+  "etat_emotionnel": "non mentionné",
+  "antecedents": [
+    "accident de voiture il y a 2 mois",
+    "fracture du poignet guérie"
+  ],
+  "evaluation": "Stress post-traumatique",
+  "prescription": [],
+  "plan_suivi": "Thérapie spécialisée de type EMDR, pas de médicament pour l'instant, revoir dans 2 semaines pour commencer les séances"
+}

@@ -1,0 +1,15 @@
+Psychiatre : Bonjour. Comment s'est passé le mois depuis la dernière consultation de suivi de votre trouble bipolaire ?
+Patient : Plutôt bien, docteur. Je dors régulièrement et mon humeur est stable.
+Psychiatre : Prenez-vous bien le lithium ?
+Patient : Oui, quatre cents milligrammes matin et soir, sans oubli.
+Psychiatre : Avez-vous des effets secondaires ?
+Patient : J'ai soif plus souvent et un léger tremblement des mains.
+Psychiatre : Ce sont des effets fréquents. Pas de nausées, pas de diarrhée ?
+Patient : Non.
+Psychiatre : Avez-vous eu des périodes d'euphorie ou de dépenses excessives ?
+Patient : Non, rien de tel.
+Psychiatre : Très bien. Je maintiens le même traitement : lithium, quatre cents milligrammes matin et soir, pendant trois mois.
+Psychiatre : Je vous prescris un bilan sanguin avec le dosage du lithium dans le sang et un contrôle des reins avant la prochaine consultation.
+Psychiatre : Buvez suffisamment d'eau, et évitez les anti-inflammatoires sans avis médical.
+Patient : D'accord.
+Psychiatre : Je vous revois dans trois mois avec les résultats.

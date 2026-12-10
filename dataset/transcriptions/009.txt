@@ -1,0 +1,15 @@
+Psychiatre : Bonjour. Dites-moi comment vous allez.
+Patient : Pas bien, docteur. Je suis infirmière aux urgences et je n'en peux plus. Je pleure en arrivant au travail.
+Psychiatre : Depuis quand ?
+Patient : Environ quatre mois. On manque de personnel et je fais des gardes de douze heures presque sans repos.
+Psychiatre : Et votre sommeil ?
+Patient : Je dors cinq heures, et je me réveille en pensant aux patients. Je suis épuisée et je n'ai plus de patience avec ma famille.
+Psychiatre : Avez-vous d'autres symptômes ?
+Patient : Juste des migraines depuis quelques semaines.
+Psychiatre : Avez-vous des idées noires ?
+Patient : Non. Je veux surtout que ça s'arrête.
+Psychiatre : Vous présentez un épuisement professionnel, ce qu'on appelle un burn-out.
+Psychiatre : Je ne vous prescris pas de médicament. Je vous propose un arrêt de travail de quinze jours pour vous reposer.
+Psychiatre : Je vous conseille aussi d'en parler à votre chef de service pour un aménagement de vos gardes.
+Patient : D'accord, merci.
+Psychiatre : Revenez me voir dans deux semaines, à la fin de l'arrêt.

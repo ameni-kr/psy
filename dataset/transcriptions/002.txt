@@ -1,0 +1,17 @@
+Psychiatre : Bonjour madame. Dites-moi ce qui vous amène.
+Patient : Bonjour docteur. Depuis trois mois, je n'ai plus goût à rien. Je suis triste presque tous les jours.
+Psychiatre : Et votre appétit, votre sommeil ?
+Patient : Je mange beaucoup moins, et je me réveille très tôt le matin, vers quatre heures, sans pouvoir me rendormir.
+Psychiatre : Comment se passe votre travail ?
+Patient : Je suis enseignante. J'ai du mal à me concentrer et je me sens fatiguée dès le matin.
+Psychiatre : Y a-t-il eu un événement particulier ces derniers mois ?
+Patient : Ma fille est partie étudier dans une autre ville. La maison est devenue très silencieuse.
+Psychiatre : Avez-vous des antécédents de dépression dans votre famille ?
+Patient : Oui, ma mère a fait une dépression il y a longtemps. Moi, je n'ai jamais été suivie.
+Psychiatre : Avez-vous des idées noires ?
+Patient : Non, mais je me sens vide.
+Psychiatre : Je vous sens abattue, mais vous parlez bien. Ce que vous décrivez correspond à un épisode dépressif d'intensité légère.
+Psychiatre : Je vous prescris de l'escitalopram, dix milligrammes, un comprimé le matin, pendant six semaines. Nous réévaluerons ensuite.
+Psychiatre : Les premiers jours, vous pouvez avoir des nausées ou un peu de somnolence. Je vous recommande aussi une psychothérapie.
+Patient : D'accord, je vais essayer.
+Psychiatre : Je vous revois dans trois semaines pour vérifier comment vous tolérez le traitement.

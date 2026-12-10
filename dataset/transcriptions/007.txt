@@ -1,0 +1,14 @@
+Psychiatre : Bonjour Rami. Qu'est-ce qui vous amène aujourd'hui ?
+Patient : Bonjour docteur. J'ai du mal à parler en public. À la fac, quand je dois présenter un exposé, je rougis, je tremble et ma voix se bloque.
+Psychiatre : Depuis quand ?
+Patient : Depuis le lycée, mais ça s'aggrave depuis un an. J'évite maintenant les cours où il y a des présentations.
+Psychiatre : Est-ce que cela concerne aussi la vie quotidienne ?
+Patient : Oui, je n'ose pas commander au café ni téléphoner. J'ai peur qu'on me juge.
+Psychiatre : Avez-vous des difficultés pour dormir ?
+Patient : Pas d'habitude. Mais la veille d'un exposé, je ne dors presque pas.
+Psychiatre : Avez-vous déjà consulté, ou pris des médicaments ?
+Patient : Non, jamais, et je ne prends aucun médicament.
+Psychiatre : Ce que vous décrivez correspond à une phobie sociale, un trouble anxieux qui se soigne bien.
+Psychiatre : Je ne vous prescris pas de médicament. Je vous propose une thérapie cognitivo-comportementale, avec des exercices d'exposition progressive.
+Patient : D'accord, je veux bien essayer.
+Psychiatre : Cette semaine, commencez par commander vous-même au café. Je vous revois dans trois semaines.

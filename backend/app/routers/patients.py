@@ -1,0 +1,1 @@
+"""Routes relatives aux patients."""

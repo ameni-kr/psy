@@ -1,0 +1,26 @@
+{
+  "motif_consultation": "Tristesse et perte d'appétit depuis 3 mois",
+  "symptomes": [
+    "tristesse",
+    "perte d'appétit",
+    "réveil précoce sans pouvoir se rendormir",
+    "fatigue importante",
+    "inactivité à la maison",
+    "pleurs fréquents",
+    "isolement : seule à la maison toute la journée"
+  ],
+  "etat_emotionnel": "triste",
+  "antecedents": [
+    "sœur ayant eu une dépression",
+    "aucune dépression personnelle antérieure"
+  ],
+  "evaluation": "Épisode dépressif léger",
+  "prescription": [
+    {
+      "medicament": "Sertraline",
+      "dose": "50 mg le matin",
+      "duree": "6 semaines"
+    }
+  ],
+  "plan_suivi": "Marche quotidienne, nausées possibles au début du traitement, revoir dans 3 semaines"
+}

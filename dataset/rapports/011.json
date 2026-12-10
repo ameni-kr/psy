@@ -1,0 +1,22 @@
+{
+  "motif_consultation": "Souhait d'arrêter un somnifère pris depuis 3 ans",
+  "symptomes": [
+    "fatigue le matin",
+    "oublis",
+    "insomnie sans le médicament"
+  ],
+  "etat_emotionnel": "inquiet de devenir dépendant",
+  "antecedents": [
+    "bromazépam 6 mg le soir depuis 3 ans",
+    "tentative d'arrêt d'une semaine avec nervosité et insomnie"
+  ],
+  "evaluation": "Habituation au bromazépam (dépendance modérée)",
+  "prescription": [
+    {
+      "medicament": "Bromazépam",
+      "dose": "3 mg (un demi-comprimé) le soir",
+      "duree": "2 semaines, puis réévaluation avant l'arrêt complet"
+    }
+  ],
+  "plan_suivi": "Conseils de sommeil : heures de coucher régulières, pas d'écran dans l'heure précédente, pas de café l'après-midi, revoir dans 2 semaines"
+}

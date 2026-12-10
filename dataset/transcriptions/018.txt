@@ -1,0 +1,14 @@
+Psychiatre : Aslema. Chnowa el hal ?
+Patient : Aslema docteur. Baba mat men thletha chhour. Je n'arrive pas à l'accepter. Nebki barcha, khassa fil layl.
+Psychiatre : Je suis désolé. Et le sommeil, l'appétit ?
+Patient : Nor9od chwaya barka, w ma 3andich nfas lil makla.
+Psychiatre : Voyez-vous votre famille ?
+Patient : Ey, m3a mama w khouya, ama ma nhebch nahki ma3ahom barcha.
+Psychiatre : Avez-vous déjà eu des problèmes psychologiques ?
+Patient : La, jamais.
+Psychiatre : Des idées noires ?
+Patient : La, hamdoulleh. Ama nhess rou7i wa7di.
+Psychiatre : Ce que vous vivez est un deuil normal, sans signe de dépression sévère. Je ne vous prescris pas de médicament.
+Psychiatre : Je vous propose un soutien psychologique et un groupe de parole pour les personnes endeuillées. Essayez de passer du temps avec votre mère et votre frère.
+Patient : Behi docteur, ya3tik essaha.
+Psychiatre : Je vous revois dans deux semaines.

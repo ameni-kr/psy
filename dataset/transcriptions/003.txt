@@ -1,0 +1,14 @@
+Psychiatre : Bonjour monsieur. Je vous écoute.
+Patient : Bonjour docteur. Ma femme est décédée il y a quatre mois. Je n'arrive pas à remonter la pente.
+Psychiatre : Je suis désolé pour votre perte. Comment vivez-vous ces jours-ci ?
+Patient : Je pleure souvent, surtout le soir. Je dors mal et je mange peu.
+Psychiatre : Voyez-vous encore vos proches, vos amis ?
+Patient : Moins qu'avant. Je reste souvent seul à la maison. Mes enfants m'appellent, mais je n'ai pas envie de parler.
+Psychiatre : Continuez-vous à vous occuper de vous et à sortir un peu ?
+Patient : Je vais à la mosquée le vendredi, c'est tout.
+Psychiatre : Avez-vous déjà eu des problèmes psychologiques avant ce décès ?
+Patient : Non, jamais. J'ai seulement de la tension, que je soigne.
+Psychiatre : Ce que vous vivez est une réaction de deuil normale. Je ne vois pas de signe de dépression sévère.
+Psychiatre : Je ne vous prescris pas de médicament. Je vous propose une psychothérapie de soutien et un groupe de parole pour personnes endeuillées.
+Patient : Je veux bien essayer.
+Psychiatre : Essayez aussi de voir vos enfants régulièrement. Je vous revois dans deux semaines.

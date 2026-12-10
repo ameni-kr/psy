@@ -1,0 +1,452 @@
+[
+  {
+    "id": "007",
+    "code_patient": "P007",
+    "langue": "fr",
+    "titre": "Phobie sociale (sans prescription, TCC)",
+    "dialogue": [
+      ["Psychiatre", "Bonjour Rami. Qu'est-ce qui vous amène aujourd'hui ?"],
+      ["Patient", "Bonjour docteur. J'ai du mal à parler en public. À la fac, quand je dois présenter un exposé, je rougis, je tremble et ma voix se bloque."],
+      ["Psychiatre", "Depuis quand ?"],
+      ["Patient", "Depuis le lycée, mais ça s'aggrave depuis un an. J'évite maintenant les cours où il y a des présentations."],
+      ["Psychiatre", "Est-ce que cela concerne aussi la vie quotidienne ?"],
+      ["Patient", "Oui, je n'ose pas commander au café ni téléphoner. J'ai peur qu'on me juge."],
+      ["Psychiatre", "Avez-vous des difficultés pour dormir ?"],
+      ["Patient", "Pas d'habitude. Mais la veille d'un exposé, je ne dors presque pas."],
+      ["Psychiatre", "Avez-vous déjà consulté, ou pris des médicaments ?"],
+      ["Patient", "Non, jamais, et je ne prends aucun médicament."],
+      ["Psychiatre", "Ce que vous décrivez correspond à une phobie sociale, un trouble anxieux qui se soigne bien."],
+      ["Psychiatre", "Je ne vous prescris pas de médicament. Je vous propose une thérapie cognitivo-comportementale, avec des exercices d'exposition progressive."],
+      ["Patient", "D'accord, je veux bien essayer."],
+      ["Psychiatre", "Cette semaine, commencez par commander vous-même au café. Je vous revois dans trois semaines."]
+    ],
+    "rapport": {
+      "motif_consultation": "Difficulté à parler en public, anxiété dans les situations sociales",
+      "symptomes": ["rougissement", "tremblements", "blocage de la voix", "évitement des cours avec exposés", "évitement du téléphone et de commander au café", "peur d'être jugé", "insomnie la veille des exposés"],
+      "etat_emotionnel": "anxieux",
+      "antecedents": ["aucune consultation antérieure", "aucun médicament en cours"],
+      "evaluation": "Phobie sociale",
+      "prescription": [],
+      "plan_suivi": "Thérapie cognitivo-comportementale avec exposition progressive, commander seul au café cette semaine, revoir dans 3 semaines"
+    }
+  },
+  {
+    "id": "008",
+    "code_patient": "P008",
+    "langue": "fr",
+    "titre": "Trouble obsessionnel compulsif (avec prescription, humeur non mentionnée)",
+    "dialogue": [
+      ["Psychiatre", "Bonjour madame. Je vous écoute."],
+      ["Patient", "Bonjour docteur. Je me lave les mains des dizaines de fois par jour. J'ai peur des microbes et j'ai les mains abîmées."],
+      ["Psychiatre", "Depuis combien de temps ?"],
+      ["Patient", "Environ huit mois. Ça a commencé doucement, et maintenant ça prend presque deux heures par jour."],
+      ["Psychiatre", "Y a-t-il d'autres rituels ? Des vérifications, par exemple ?"],
+      ["Patient", "Je vérifie la porte et le gaz plusieurs fois avant de partir. Si je n'ai pas fini, je recommence depuis le début."],
+      ["Psychiatre", "Savez-vous que ces peurs sont exagérées ?"],
+      ["Patient", "Oui, je le sais, mais je n'arrive pas à m'arrêter. J'arrive en retard au travail à cause de ça."],
+      ["Psychiatre", "Avez-vous des antécédents psychiatriques ?"],
+      ["Patient", "Non. Mon père était très maniaque, mais personne n'a jamais été soigné dans la famille."],
+      ["Psychiatre", "Ce tableau correspond à un trouble obsessionnel compulsif."],
+      ["Psychiatre", "Je vous prescris de la fluoxétine, vingt milligrammes le matin, pendant huit semaines. Les effets mettent du temps à apparaître."],
+      ["Psychiatre", "Je vous recommande aussi une thérapie cognitivo-comportementale, avec exposition et prévention de la réponse."],
+      ["Patient", "D'accord."],
+      ["Psychiatre", "Je vous revois dans quatre semaines."]
+    ],
+    "rapport": {
+      "motif_consultation": "Lavages de mains répétés et vérifications depuis environ 8 mois",
+      "symptomes": ["lavage des mains des dizaines de fois par jour", "mains abîmées", "peur des microbes", "vérifications répétées de la porte et du gaz", "rituels recommencés depuis le début si interrompus", "rituels d'environ 2 heures par jour", "retards au travail"],
+      "etat_emotionnel": "non mentionné",
+      "antecedents": ["aucun antécédent psychiatrique", "père décrit comme très maniaque, jamais soigné"],
+      "evaluation": "Trouble obsessionnel compulsif",
+      "prescription": [
+        {"medicament": "Fluoxétine", "dose": "20 mg le matin", "duree": "8 semaines"}
+      ],
+      "plan_suivi": "Thérapie cognitivo-comportementale avec exposition et prévention de la réponse, effets du traitement retardés, revoir dans 4 semaines"
+    }
+  },
+  {
+    "id": "009",
+    "code_patient": "P009",
+    "langue": "fr",
+    "titre": "Épuisement professionnel d'une infirmière (arrêt de travail, sans médicament)",
+    "dialogue": [
+      ["Psychiatre", "Bonjour. Dites-moi comment vous allez."],
+      ["Patient", "Pas bien, docteur. Je suis infirmière aux urgences et je n'en peux plus. Je pleure en arrivant au travail."],
+      ["Psychiatre", "Depuis quand ?"],
+      ["Patient", "Environ quatre mois. On manque de personnel et je fais des gardes de douze heures presque sans repos."],
+      ["Psychiatre", "Et votre sommeil ?"],
+      ["Patient", "Je dors cinq heures, et je me réveille en pensant aux patients. Je suis épuisée et je n'ai plus de patience avec ma famille."],
+      ["Psychiatre", "Avez-vous d'autres symptômes ?"],
+      ["Patient", "Juste des migraines depuis quelques semaines."],
+      ["Psychiatre", "Avez-vous des idées noires ?"],
+      ["Patient", "Non. Je veux surtout que ça s'arrête."],
+      ["Psychiatre", "Vous présentez un épuisement professionnel, ce qu'on appelle un burn-out."],
+      ["Psychiatre", "Je ne vous prescris pas de médicament. Je vous propose un arrêt de travail de quinze jours pour vous reposer."],
+      ["Psychiatre", "Je vous conseille aussi d'en parler à votre chef de service pour un aménagement de vos gardes."],
+      ["Patient", "D'accord, merci."],
+      ["Psychiatre", "Revenez me voir dans deux semaines, à la fin de l'arrêt."]
+    ],
+    "rapport": {
+      "motif_consultation": "Épuisement au travail depuis environ 4 mois",
+      "symptomes": ["pleurs en arrivant au travail", "sommeil d'environ 5 heures", "réveils avec pensées liées aux patients", "épuisement", "impatience avec la famille", "migraines depuis quelques semaines"],
+      "etat_emotionnel": "épuisé",
+      "antecedents": [],
+      "evaluation": "Épuisement professionnel (burn-out)",
+      "prescription": [],
+      "plan_suivi": "Arrêt de travail de 15 jours, parler à son chef de service d'un aménagement des gardes, revoir dans 2 semaines"
+    }
+  },
+  {
+    "id": "010",
+    "code_patient": "P010",
+    "langue": "fr",
+    "titre": "Adolescent avec sa mère : anxiété scolaire (sans prescription)",
+    "dialogue": [
+      ["Psychiatre", "Bonjour. Nous sommes avec Adam, seize ans, et sa maman. Adam, qu'est-ce qui se passe ?"],
+      ["Patient", "Bonjour. Je n'arrive plus à aller au lycée. Le matin, j'ai mal au ventre et j'ai envie de vomir."],
+      ["Mère", "Il a raté trois semaines de cours ce trimestre, docteur."],
+      ["Psychiatre", "Adam, qu'est-ce qui te fait peur au lycée ?"],
+      ["Patient", "Les contrôles, surtout. Et quand le professeur m'interroge, j'ai l'impression que tout le monde me regarde."],
+      ["Psychiatre", "Et à la maison, comment ça se passe ?"],
+      ["Mère", "Il reste dans sa chambre avec son téléphone. Il dort mal, il s'endort vers trois heures du matin."],
+      ["Psychiatre", "Adam, est-ce que quelqu'un t'embête au lycée ?"],
+      ["Patient", "Non, personne."],
+      ["Psychiatre", "Y a-t-il déjà eu des difficultés de ce genre ?"],
+      ["Mère", "Non, il a toujours été un bon élève, un peu timide."],
+      ["Psychiatre", "Ce que vous décrivez ressemble à une anxiété scolaire avec refus d'aller à l'école."],
+      ["Psychiatre", "Je ne donne pas de médicament pour l'instant. Je propose des séances de thérapie avec un retour progressif au lycée, et un coucher à heure fixe, sans téléphone dans la chambre."],
+      ["Mère", "D'accord, nous allons essayer."],
+      ["Psychiatre", "Je vous revois tous les deux dans deux semaines."]
+    ],
+    "rapport": {
+      "motif_consultation": "Refus d'aller au lycée avec douleurs abdominales le matin",
+      "symptomes": ["mal au ventre et nausées le matin", "3 semaines de cours manquées ce trimestre", "peur des contrôles et des interrogations orales", "impression d'être regardé par tous", "retrait dans sa chambre avec son téléphone", "endormissement vers 3 h du matin"],
+      "etat_emotionnel": "non mentionné",
+      "antecedents": ["bon élève, décrit comme un peu timide", "aucune difficulté de ce genre auparavant", "pas de harcèlement au lycée selon le patient"],
+      "evaluation": "Anxiété scolaire avec refus d'aller à l'école",
+      "prescription": [],
+      "plan_suivi": "Séances de thérapie avec retour progressif au lycée, coucher à heure fixe sans téléphone dans la chambre, revoir le patient et sa mère dans 2 semaines"
+    }
+  },
+  {
+    "id": "011",
+    "code_patient": "P011",
+    "langue": "fr",
+    "titre": "Sevrage progressif d'un somnifère (diminution de dose)",
+    "dialogue": [
+      ["Psychiatre", "Bonjour monsieur. Qu'est-ce qui vous amène ?"],
+      ["Patient", "Bonjour docteur. Je prends du bromazépam tous les soirs depuis trois ans pour dormir, et je voudrais arrêter."],
+      ["Psychiatre", "Quelle dose prenez-vous ?"],
+      ["Patient", "Six milligrammes, un comprimé le soir. Sans lui, je ne dors pas du tout."],
+      ["Psychiatre", "Pourquoi voulez-vous arrêter ?"],
+      ["Patient", "Je suis plus fatigué le matin et j'oublie des choses. J'ai peur d'être dépendant."],
+      ["Psychiatre", "Avez-vous déjà essayé d'arrêter ?"],
+      ["Patient", "Une fois, pendant une semaine. J'étais très nerveux et je n'ai pas dormi."],
+      ["Psychiatre", "Votre corps s'est habitué au médicament, c'est une dépendance modérée. Il ne faut pas arrêter brutalement."],
+      ["Psychiatre", "Pendant deux semaines, vous prendrez trois milligrammes le soir, c'est-à-dire un demi-comprimé. Ensuite nous réévaluerons avant l'arrêt complet."],
+      ["Psychiatre", "Pour le sommeil, je vous conseille des heures de coucher régulières, pas d'écran dans l'heure qui précède, et pas de café l'après-midi."],
+      ["Patient", "D'accord, merci."],
+      ["Psychiatre", "Je vous revois dans deux semaines."]
+    ],
+    "rapport": {
+      "motif_consultation": "Souhait d'arrêter un somnifère pris depuis 3 ans",
+      "symptomes": ["fatigue le matin", "oublis", "insomnie sans le médicament"],
+      "etat_emotionnel": "inquiet de devenir dépendant",
+      "antecedents": ["bromazépam 6 mg le soir depuis 3 ans", "tentative d'arrêt d'une semaine avec nervosité et insomnie"],
+      "evaluation": "Habituation au bromazépam (dépendance modérée)",
+      "prescription": [
+        {"medicament": "Bromazépam", "dose": "3 mg (un demi-comprimé) le soir", "duree": "2 semaines, puis réévaluation avant l'arrêt complet"}
+      ],
+      "plan_suivi": "Conseils de sommeil : heures de coucher régulières, pas d'écran dans l'heure précédente, pas de café l'après-midi, revoir dans 2 semaines"
+    }
+  },
+  {
+    "id": "012",
+    "code_patient": "P012",
+    "langue": "fr",
+    "titre": "Suivi d'un trouble bipolaire (traitement maintenu, bilan sanguin)",
+    "dialogue": [
+      ["Psychiatre", "Bonjour. Comment s'est passé le mois depuis la dernière consultation de suivi de votre trouble bipolaire ?"],
+      ["Patient", "Plutôt bien, docteur. Je dors régulièrement et mon humeur est stable."],
+      ["Psychiatre", "Prenez-vous bien le lithium ?"],
+      ["Patient", "Oui, quatre cents milligrammes matin et soir, sans oubli."],
+      ["Psychiatre", "Avez-vous des effets secondaires ?"],
+      ["Patient", "J'ai soif plus souvent et un léger tremblement des mains."],
+      ["Psychiatre", "Ce sont des effets fréquents. Pas de nausées, pas de diarrhée ?"],
+      ["Patient", "Non."],
+      ["Psychiatre", "Avez-vous eu des périodes d'euphorie ou de dépenses excessives ?"],
+      ["Patient", "Non, rien de tel."],
+      ["Psychiatre", "Très bien. Je maintiens le même traitement : lithium, quatre cents milligrammes matin et soir, pendant trois mois."],
+      ["Psychiatre", "Je vous prescris un bilan sanguin avec le dosage du lithium dans le sang et un contrôle des reins avant la prochaine consultation."],
+      ["Psychiatre", "Buvez suffisamment d'eau, et évitez les anti-inflammatoires sans avis médical."],
+      ["Patient", "D'accord."],
+      ["Psychiatre", "Je vous revois dans trois mois avec les résultats."]
+    ],
+    "rapport": {
+      "motif_consultation": "Consultation de suivi d'un trouble bipolaire",
+      "symptomes": ["soif plus fréquente", "léger tremblement des mains"],
+      "etat_emotionnel": "stable",
+      "antecedents": ["trouble bipolaire", "traitement par lithium en cours"],
+      "evaluation": "Humeur stable sous traitement, pas d'épisode d'euphorie",
+      "prescription": [
+        {"medicament": "Lithium", "dose": "400 mg matin et soir", "duree": "3 mois (poursuite, sans changement de dose)"}
+      ],
+      "plan_suivi": "Bilan sanguin avec dosage du lithium et contrôle des reins avant la prochaine consultation, bien boire, éviter les anti-inflammatoires sans avis médical, revoir dans 3 mois"
+    }
+  },
+  {
+    "id": "013",
+    "code_patient": "P013",
+    "langue": "fr",
+    "titre": "État dépressif léger du post-partum (sans prescription)",
+    "dialogue": [
+      ["Psychiatre", "Bonjour madame. Félicitations pour votre bébé. Comment vous sentez-vous ?"],
+      ["Patient", "Merci. Pas très bien. Mon bébé a trois mois et je pleure souvent sans raison."],
+      ["Psychiatre", "Depuis quand ?"],
+      ["Patient", "Depuis environ deux mois. Je me sens coupable de ne pas être heureuse comme je devrais l'être."],
+      ["Psychiatre", "Comment se passent les nuits ?"],
+      ["Patient", "Le bébé se réveille souvent, mais même quand il dort, je n'arrive pas à me reposer."],
+      ["Psychiatre", "Êtes-vous aidée à la maison ?"],
+      ["Patient", "Mon mari travaille beaucoup. Ma mère vient parfois."],
+      ["Psychiatre", "Avez-vous des pensées inquiétantes concernant votre bébé ?"],
+      ["Patient", "Non, je l'aime. Je veux simplement dormir et ne plus pleurer."],
+      ["Psychiatre", "Avez-vous déjà fait une dépression ?"],
+      ["Patient", "Non, jamais."],
+      ["Psychiatre", "Ce que vous décrivez ressemble à un état dépressif léger du post-partum."],
+      ["Psychiatre", "Je ne vous prescris pas de médicament pour l'instant. Je vous propose des séances de soutien psychologique."],
+      ["Psychiatre", "Parlez à votre mari pour qu'il s'occupe du bébé une nuit sur deux. Je vous revois dans deux semaines."]
+    ],
+    "rapport": {
+      "motif_consultation": "Pleurs fréquents et mal-être depuis environ 2 mois, bébé de 3 mois",
+      "symptomes": ["pleurs fréquents sans raison", "sentiment de culpabilité", "difficulté à se reposer même quand le bébé dort"],
+      "etat_emotionnel": "triste et coupable",
+      "antecedents": ["accouchement il y a 3 mois", "aucune dépression antérieure"],
+      "evaluation": "État dépressif léger du post-partum",
+      "prescription": [],
+      "plan_suivi": "Séances de soutien psychologique, partager les nuits avec son mari (une nuit sur deux), revoir dans 2 semaines"
+    }
+  },
+  {
+    "id": "014",
+    "code_patient": "P014",
+    "langue": "fr",
+    "titre": "Stress post-traumatique après un accident de voiture (sans prescription)",
+    "dialogue": [
+      ["Psychiatre", "Bonjour monsieur. Racontez-moi ce qui vous amène."],
+      ["Patient", "Bonjour docteur. J'ai eu un accident de voiture il y a deux mois. Depuis, je ne peux plus conduire."],
+      ["Psychiatre", "Que ressentez-vous quand vous essayez ?"],
+      ["Patient", "Mes mains tremblent, mon cœur s'emballe et je revois l'accident."],
+      ["Psychiatre", "Le revoyez-vous à d'autres moments ?"],
+      ["Patient", "Oui, la nuit, en cauchemars. Je me réveille en sueur trois ou quatre fois par semaine."],
+      ["Psychiatre", "Avez-vous été blessé ?"],
+      ["Patient", "Une fracture du poignet, qui est guérie. Mais je sursaute au moindre bruit de freinage."],
+      ["Psychiatre", "Évitez-vous certaines situations ?"],
+      ["Patient", "Je ne prends plus la route où c'est arrivé et je demande à ma femme de me conduire."],
+      ["Psychiatre", "Ce que vous décrivez correspond à un stress post-traumatique."],
+      ["Psychiatre", "Je vous propose une thérapie spécialisée, par exemple l'EMDR. Pas de médicament pour l'instant."],
+      ["Patient", "D'accord."],
+      ["Psychiatre", "Je vous revois dans deux semaines pour commencer les séances."]
+    ],
+    "rapport": {
+      "motif_consultation": "Impossibilité de conduire depuis un accident de voiture il y a 2 mois",
+      "symptomes": ["tremblements des mains et palpitations à l'idée de conduire", "reviviscences de l'accident", "cauchemars avec réveils en sueur 3 à 4 fois par semaine", "sursauts au bruit de freinage", "évitement de la route de l'accident", "se fait conduire par sa femme"],
+      "etat_emotionnel": "non mentionné",
+      "antecedents": ["accident de voiture il y a 2 mois", "fracture du poignet guérie"],
+      "evaluation": "Stress post-traumatique",
+      "prescription": [],
+      "plan_suivi": "Thérapie spécialisée de type EMDR, pas de médicament pour l'instant, revoir dans 2 semaines pour commencer les séances"
+    }
+  },
+  {
+    "id": "015",
+    "code_patient": "P015",
+    "langue": "tn",
+    "titre": "Anxiété liée au travail, mélange tunisien/français (sans prescription)",
+    "dialogue": [
+      ["Psychiatre", "Aslema, labes ? Chnowa el mochkla ?"],
+      ["Patient", "Aslema docteur. Taw 3andi chhar w ana stressé barcha fil khedma. Galbi yedhrab bsur3a w ma nrakkezch."],
+      ["Psychiatre", "D'accord. Quand est-ce que ça arrive ? Tous les jours ?"],
+      ["Patient", "Kol nhar, surtout fil sbeh quand j'arrive au bureau. Rassi yoûjaâni zeda."],
+      ["Psychiatre", "Et le sommeil, vous dormez bien ?"],
+      ["Patient", "La, ma nnamch behi. Nsahar nfakker fil khedma, w nest9ez barcha marrat fil layl."],
+      ["Psychiatre", "Qu'est-ce qui a changé au travail ?"],
+      ["Patient", "3tawni projet jdid, w el chef yetlob menni barcha. Ana ingénieur."],
+      ["Psychiatre", "Avez-vous des idées noires ?"],
+      ["Patient", "La, hamdoulleh. Mouch lel darja hedhi."],
+      ["Psychiatre", "Avez-vous déjà vu un psychiatre ?"],
+      ["Patient", "La, hethi awel marra."],
+      ["Psychiatre", "Behi. Ce que vous décrivez est un trouble anxieux lié au stress du travail. Je ne vous prescris pas de médicament pour le moment."],
+      ["Psychiatre", "Je vous conseille de faire des exercices de respiration, de marcher trente minutes par jour et de limiter le café."],
+      ["Patient", "Behi docteur, ya3tik essaha."],
+      ["Psychiatre", "Je vous revois dans deux semaines."]
+    ],
+    "rapport": {
+      "motif_consultation": "Stress important au travail depuis environ 1 mois",
+      "symptomes": ["palpitations", "difficulté de concentration", "maux de tête", "sommeil perturbé avec réveils nocturnes", "ruminations liées au travail la nuit"],
+      "etat_emotionnel": "stressé",
+      "antecedents": ["première consultation psychiatrique", "nouveau projet professionnel avec forte pression de la part du chef"],
+      "evaluation": "Trouble anxieux lié au stress professionnel",
+      "prescription": [],
+      "plan_suivi": "Exercices de respiration, marche de 30 minutes par jour, limiter le café, revoir dans 2 semaines"
+    }
+  },
+  {
+    "id": "016",
+    "code_patient": "P016",
+    "langue": "tn",
+    "titre": "Épisode dépressif léger, mélange tunisien/français (avec prescription)",
+    "dialogue": [
+      ["Psychiatre", "Aslema madame. Chnowa el hal ?"],
+      ["Patient", "Mouch behya docteur. Men thletha chhour ana hazina w ma 3andich nafs lil makla."],
+      ["Psychiatre", "Et pour dormir ?"],
+      ["Patient", "N9oum bakri barcha w ma nrajja3ch nor9d."],
+      ["Psychiatre", "Comment vous sentez-vous pendant la journée ?"],
+      ["Patient", "Taa3ba barcha. Ma na3melch 7ata 7aja fil dar. Nebki barcha."],
+      ["Psychiatre", "Y a-t-il eu un événement difficile récemment ?"],
+      ["Patient", "La, mafamma chay mou3ayyen. Ama ana wahdi fil dar tout la journée."],
+      ["Psychiatre", "Avez-vous des antécédents de dépression ?"],
+      ["Patient", "La, jamais. Ama okhti kenet 3andha dépression."],
+      ["Psychiatre", "Des idées noires ?"],
+      ["Patient", "La, hamdoulleh."],
+      ["Psychiatre", "Ce que vous décrivez correspond à un épisode dépressif léger. Je vous prescris de la sertraline, cinquante milligrammes le matin, pendant six semaines."],
+      ["Psychiatre", "Les premiers jours, vous pouvez avoir un peu de nausées. Je vous recommande aussi de sortir marcher un peu chaque jour."],
+      ["Patient", "Behi docteur."],
+      ["Psychiatre", "Je vous revois dans trois semaines."]
+    ],
+    "rapport": {
+      "motif_consultation": "Tristesse et perte d'appétit depuis 3 mois",
+      "symptomes": ["tristesse", "perte d'appétit", "réveil précoce sans pouvoir se rendormir", "fatigue importante", "inactivité à la maison", "pleurs fréquents", "isolement : seule à la maison toute la journée"],
+      "etat_emotionnel": "triste",
+      "antecedents": ["sœur ayant eu une dépression", "aucune dépression personnelle antérieure"],
+      "evaluation": "Épisode dépressif léger",
+      "prescription": [
+        {"medicament": "Sertraline", "dose": "50 mg le matin", "duree": "6 semaines"}
+      ],
+      "plan_suivi": "Marche quotidienne, nausées possibles au début du traitement, revoir dans 3 semaines"
+    }
+  },
+  {
+    "id": "017",
+    "code_patient": "P017",
+    "langue": "tn",
+    "titre": "Stress avant le baccalauréat, mélange tunisien/français (sans prescription)",
+    "dialogue": [
+      ["Psychiatre", "Aslema. 3lach jitni lyoum ?"],
+      ["Patient", "Aslema docteur. El bac 9rib w ana khayef barcha. Ma na3rafch nrakkez."],
+      ["Psychiatre", "Qu'est-ce que vous ressentez avant de réviser ?"],
+      ["Patient", "Galbi ydo9 bil 9wi. Kif n7il el cours, nensa kol chay."],
+      ["Psychiatre", "Et le sommeil, l'appétit ?"],
+      ["Patient", "Nor9od 4 sa3at barka w zid ma nakelch barcha."],
+      ["Psychiatre", "Avez-vous déjà eu des moments d'anxiété avant ?"],
+      ["Patient", "Chwaya, 9bal el contrôles. Mouch kima taw."],
+      ["Psychiatre", "Vos parents vous mettent la pression ?"],
+      ["Patient", "Ey, baba yetlob menni moyenne 3alya w yheb nkoun médecin."],
+      ["Psychiatre", "Ce que vous décrivez est une anxiété de performance. Je ne vous prescris pas de médicament."],
+      ["Psychiatre", "Je vous conseille de faire un planning de révision, de dormir au moins sept heures et de faire des pauses de respiration. Je souhaite aussi parler avec vos parents."],
+      ["Patient", "Behi docteur."],
+      ["Psychiatre", "Je vous revois dans trois semaines, ou avant si ça s'aggrave."]
+    ],
+    "rapport": {
+      "motif_consultation": "Peur et stress à l'approche du baccalauréat",
+      "symptomes": ["palpitations", "oublis du cours à l'ouverture des révisions", "sommeil limité à 4 heures", "baisse de l'appétit", "difficulté de concentration"],
+      "etat_emotionnel": "craintif, stressé",
+      "antecedents": ["anxiété légère avant les contrôles", "pression du père pour obtenir une moyenne élevée et devenir médecin"],
+      "evaluation": "Anxiété de performance",
+      "prescription": [],
+      "plan_suivi": "Planning de révision, dormir au moins 7 heures, pauses de respiration, entretien avec les parents, revoir dans 3 semaines ou avant si aggravation"
+    }
+  },
+  {
+    "id": "018",
+    "code_patient": "P018",
+    "langue": "tn",
+    "titre": "Deuil du père, mélange tunisien/français (sans prescription)",
+    "dialogue": [
+      ["Psychiatre", "Aslema. Chnowa el hal ?"],
+      ["Patient", "Aslema docteur. Baba mat men thletha chhour. Je n'arrive pas à l'accepter. Nebki barcha, khassa fil layl."],
+      ["Psychiatre", "Je suis désolé. Et le sommeil, l'appétit ?"],
+      ["Patient", "Nor9od chwaya barka, w ma 3andich nfas lil makla."],
+      ["Psychiatre", "Voyez-vous votre famille ?"],
+      ["Patient", "Ey, m3a mama w khouya, ama ma nhebch nahki ma3ahom barcha."],
+      ["Psychiatre", "Avez-vous déjà eu des problèmes psychologiques ?"],
+      ["Patient", "La, jamais."],
+      ["Psychiatre", "Des idées noires ?"],
+      ["Patient", "La, hamdoulleh. Ama nhess rou7i wa7di."],
+      ["Psychiatre", "Ce que vous vivez est un deuil normal, sans signe de dépression sévère. Je ne vous prescris pas de médicament."],
+      ["Psychiatre", "Je vous propose un soutien psychologique et un groupe de parole pour les personnes endeuillées. Essayez de passer du temps avec votre mère et votre frère."],
+      ["Patient", "Behi docteur, ya3tik essaha."],
+      ["Psychiatre", "Je vous revois dans deux semaines."]
+    ],
+    "rapport": {
+      "motif_consultation": "Difficulté à accepter le décès de son père il y a 3 mois",
+      "symptomes": ["pleurs fréquents, surtout la nuit", "sommeil réduit", "perte d'appétit", "isolement relatif vis-à-vis de la famille", "sentiment de solitude"],
+      "etat_emotionnel": "triste",
+      "antecedents": ["aucun problème psychologique antérieur"],
+      "evaluation": "Deuil normal, sans signe de dépression sévère",
+      "prescription": [],
+      "plan_suivi": "Soutien psychologique, groupe de parole pour personnes endeuillées, passer du temps avec sa mère et son frère, revoir dans 2 semaines"
+    }
+  },
+  {
+    "id": "019",
+    "code_patient": "P019",
+    "langue": "tn",
+    "titre": "Trouble panique, mélange tunisien/français (sans prescription)",
+    "dialogue": [
+      ["Psychiatre", "Aslema monsieur. Racontez-moi ce qui s'est passé."],
+      ["Patient", "Aslema docteur. Fil chhar elli fet 3andi thleth crises. El louwla kenet fil café : galbi yedhrab, ma n9ouderch netnefes w khmamt bech nmout."],
+      ["Psychiatre", "Combien de temps durent ces crises ?"],
+      ["Patient", "10 wala 15 minutes. Ba3d nkoun taa3ban barcha w nkhaf teji marra okhra."],
+      ["Psychiatre", "Avez-vous fait un bilan médical ?"],
+      ["Patient", "Ey, 3and el cardiologue. Tout était normal, el ECG w l'écho."],
+      ["Psychiatre", "Est-ce que ça change votre vie ?"],
+      ["Patient", "Ey, ma 3adch nodkhol lil café wala lil supermarché wahdi."],
+      ["Psychiatre", "Avez-vous des antécédents psychiatriques ?"],
+      ["Patient", "La. Ama nechrab 4 wala 5 cafés fil nhar."],
+      ["Psychiatre", "Ce que vous décrivez correspond à un trouble panique avec début d'évitement. Je ne vous prescris pas de médicament pour le moment."],
+      ["Psychiatre", "Je vous propose une thérapie cognitivo-comportementale, et de réduire fortement le café."],
+      ["Patient", "Behi docteur."],
+      ["Psychiatre", "Je vous revois dans deux semaines."]
+    ],
+    "rapport": {
+      "motif_consultation": "3 crises d'angoisse brutales au cours du dernier mois",
+      "symptomes": ["palpitations", "difficulté à respirer", "peur de mourir pendant les crises", "crises de 10 à 15 minutes", "fatigue après les crises", "peur d'une nouvelle crise", "évitement des cafés et des supermarchés en solitaire"],
+      "etat_emotionnel": "anxieux",
+      "antecedents": ["bilan cardiologique normal (électrocardiogramme et échographie)", "aucun antécédent psychiatrique", "4 à 5 cafés par jour"],
+      "evaluation": "Trouble panique avec début d'évitement",
+      "prescription": [],
+      "plan_suivi": "Thérapie cognitivo-comportementale, réduire fortement le café, revoir dans 2 semaines"
+    }
+  },
+  {
+    "id": "020",
+    "code_patient": "P020",
+    "langue": "tn",
+    "titre": "Suivi sous sertraline, mélange tunisien/français (poursuite du traitement)",
+    "dialogue": [
+      ["Psychiatre", "Aslema. Comment allez-vous depuis la dernière fois ?"],
+      ["Patient", "Aslema docteur. Hamdoulleh, behi aktar. Nnam 6 sa3at taw."],
+      ["Psychiatre", "Et l'humeur ?"],
+      ["Patient", "Moins triste. Nokhrej ma3a jarti nemchi chwaya."],
+      ["Psychiatre", "Vous prenez bien la sertraline ?"],
+      ["Patient", "Ey, kol sbeh, ma nensech."],
+      ["Psychiatre", "Des effets secondaires ?"],
+      ["Patient", "Chwaya bouche sèche, w mara mara nhess b dokha khfifa. Ama mouch barcha."],
+      ["Psychiatre", "Ce sont des effets courants, ils diminuent avec le temps. Votre évolution est bonne. Je maintiens le même traitement : sertraline, cinquante milligrammes le matin, pendant trois mois supplémentaires."],
+      ["Psychiatre", "Buvez de l'eau régulièrement. Si les vertiges augmentent, appelez-moi."],
+      ["Patient", "Behi docteur."],
+      ["Psychiatre", "Je vous revois dans six semaines."]
+    ],
+    "rapport": {
+      "motif_consultation": "Consultation de suivi sous traitement antidépresseur",
+      "symptomes": ["bouche sèche", "légers vertiges occasionnels"],
+      "etat_emotionnel": "amélioré, moins triste",
+      "antecedents": ["traitement par sertraline en cours"],
+      "evaluation": "Bonne évolution sous traitement",
+      "prescription": [
+        {"medicament": "Sertraline", "dose": "50 mg le matin", "duree": "3 mois supplémentaires (poursuite, sans changement de dose)"}
+      ],
+      "plan_suivi": "Boire de l'eau régulièrement, appeler si les vertiges augmentent, revoir dans 6 semaines"
+    }
+  }
+]

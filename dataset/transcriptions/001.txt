@@ -1,0 +1,16 @@
+Psychiatre : Bonjour, installez-vous. Qu'est-ce qui vous amène aujourd'hui ?
+Patient : Bonjour docteur. Je dors très mal depuis environ deux mois. Je me réveille plusieurs fois la nuit et je n'arrive plus à me rendormir.
+Psychiatre : D'accord. Et pendant la journée, comment vous sentez-vous ?
+Patient : Très fatigué. Au travail, j'ai le cœur qui bat vite et je suis irritable avec mes collègues.
+Psychiatre : Que s'est-il passé au travail ces derniers mois ?
+Patient : On m'a confié la direction d'un projet important, avec des délais très serrés. Je pense au travail même le soir.
+Psychiatre : Avez-vous déjà eu des difficultés de ce type auparavant ?
+Patient : Il y a deux ans, j'ai fait une période de déprime après un déménagement, mais je n'ai pas été suivi.
+Psychiatre : Consommez-vous du café ou d'autres excitants ?
+Patient : Quatre ou cinq cafés par jour.
+Psychiatre : Avez-vous des idées noires en ce moment ?
+Patient : Non, pas du tout. Je suis juste épuisé.
+Psychiatre : Je vous sens tendu. Ce que vous décrivez ressemble à un trouble anxieux lié au stress professionnel.
+Psychiatre : Je vous conseille de réduire le café après midi et de faire des exercices de respiration le soir. Je ne vous prescris pas de médicament pour le moment.
+Patient : D'accord, merci docteur.
+Psychiatre : Nous nous revoyons dans deux semaines pour faire le point.

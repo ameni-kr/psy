@@ -1,0 +1,21 @@
+{
+  "motif_consultation": "Consultation de suivi d'un trouble bipolaire",
+  "symptomes": [
+    "soif plus fréquente",
+    "léger tremblement des mains"
+  ],
+  "etat_emotionnel": "stable",
+  "antecedents": [
+    "trouble bipolaire",
+    "traitement par lithium en cours"
+  ],
+  "evaluation": "Humeur stable sous traitement, pas d'épisode d'euphorie",
+  "prescription": [
+    {
+      "medicament": "Lithium",
+      "dose": "400 mg matin et soir",
+      "duree": "3 mois (poursuite, sans changement de dose)"
+    }
+  ],
+  "plan_suivi": "Bilan sanguin avec dosage du lithium et contrôle des reins avant la prochaine consultation, bien boire, éviter les anti-inflammatoires sans avis médical, revoir dans 3 mois"
+}

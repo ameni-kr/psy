@@ -1,0 +1,20 @@
+{
+  "motif_consultation": "Consultation de suivi après début de traitement antidépresseur",
+  "symptomes": [
+    "fatigue l'après-midi persistante",
+    "nausées initiales résolues"
+  ],
+  "etat_emotionnel": "amélioré, moins triste",
+  "antecedents": [
+    "traitement par escitalopram en cours"
+  ],
+  "evaluation": "Bonne évolution sous traitement",
+  "prescription": [
+    {
+      "medicament": "Escitalopram",
+      "dose": "10 mg, un comprimé le matin",
+      "duree": "3 mois supplémentaires (poursuite, sans changement de dose)"
+    }
+  ],
+  "plan_suivi": "Continuer les marches, courte pause à midi, revoir dans 6 semaines"
+}

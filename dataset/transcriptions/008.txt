@@ -1,0 +1,15 @@
+Psychiatre : Bonjour madame. Je vous écoute.
+Patient : Bonjour docteur. Je me lave les mains des dizaines de fois par jour. J'ai peur des microbes et j'ai les mains abîmées.
+Psychiatre : Depuis combien de temps ?
+Patient : Environ huit mois. Ça a commencé doucement, et maintenant ça prend presque deux heures par jour.
+Psychiatre : Y a-t-il d'autres rituels ? Des vérifications, par exemple ?
+Patient : Je vérifie la porte et le gaz plusieurs fois avant de partir. Si je n'ai pas fini, je recommence depuis le début.
+Psychiatre : Savez-vous que ces peurs sont exagérées ?
+Patient : Oui, je le sais, mais je n'arrive pas à m'arrêter. J'arrive en retard au travail à cause de ça.
+Psychiatre : Avez-vous des antécédents psychiatriques ?
+Patient : Non. Mon père était très maniaque, mais personne n'a jamais été soigné dans la famille.
+Psychiatre : Ce tableau correspond à un trouble obsessionnel compulsif.
+Psychiatre : Je vous prescris de la fluoxétine, vingt milligrammes le matin, pendant huit semaines. Les effets mettent du temps à apparaître.
+Psychiatre : Je vous recommande aussi une thérapie cognitivo-comportementale, avec exposition et prévention de la réponse.
+Patient : D'accord.
+Psychiatre : Je vous revois dans quatre semaines.
