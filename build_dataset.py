@@ -1,7 +1,11 @@
 """Construit le dossier dataset/ à partir de TOUS les fichiers dialogues*.json.
 
-Utilisation (depuis le dossier qui contient les fichiers dialogues*.json) :
+Utilisation (depuis la racine du dépôt) :
     python build_dataset.py
+
+metadata.csv contient la colonne "langue" (utilisée par l'évaluation pour séparer
+français / tunisien-français) et des colonnes patient_* (vides : identités fictives
+générées par seed_dataset).
 
 Fichiers lus : dialogues.json, dialogues_batch2.json, dialogues_batch3.json, ...
 Chaque dialogue doit avoir : id, code_patient, titre, dialogue, rapport.
@@ -22,13 +26,14 @@ import json
 import sys
 from pathlib import Path
 
-OUT = Path("dataset")
+RACINE = Path(__file__).resolve().parent
+OUT = RACINE / "dataset"
 CHAMPS_RAPPORT = {
     "motif_consultation", "symptomes", "etat_emotionnel", "antecedents",
     "evaluation", "prescription", "plan_suivi",
 }
 
-fichiers = sorted(Path(".").glob("dialogues*.json"))
+fichiers = sorted(RACINE.glob("dialogues*.json"))
 if not fichiers:
     sys.exit("Aucun fichier dialogues*.json trouvé dans ce dossier.")
 
@@ -62,7 +67,8 @@ for fichier in fichiers:
         lignes.append([
             i,
             d["code_patient"],
-            d.get("langue", "fr"),
+            d.get("langue") or "fr",
+            "", "", "",
             f"audio/{i}.wav",
             f"transcriptions/{i}.txt",
             f"rapports/{i}.json",
@@ -73,7 +79,7 @@ lignes.sort(key=lambda l: l[0])
 
 with open(OUT / "metadata.csv", "w", newline="", encoding="utf-8-sig") as f:
     ecrivain = csv.writer(f)
-    ecrivain.writerow(["id", "code_patient", "langue", "audio", "transcription", "rapport_attendu", "titre"])
+    ecrivain.writerow(["id", "code_patient", "langue", "patient_nom", "patient_prenom", "date_naissance", "audio", "transcription", "rapport_attendu", "titre"])
     ecrivain.writerows(lignes)
 
 nb_fr = sum(1 for l in lignes if l[2] == "fr")

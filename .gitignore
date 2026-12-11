@@ -1,5 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
 venv/
-backend/.env
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+
+# Secrets / local config
+.env
+.env.*
+!.env.example
+
+# Runtime data (backend)
+*.db
+*.db-journal
 backend/data/*.db
+backend/data/.secret_key
 backend/data/uploads/*
 !backend/data/uploads/.gitkeep
+backend/data/pdfs/
+*.pdf
+
+# Evaluation outputs
+results*.csv
+results*.json
+
+# Junk / large binaries
+ffmpeg-*.tar.xz
+ffmpeg*/
+*.zip
+dataset/audio_sauvegarde
+*.log
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

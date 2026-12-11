@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap');
+
+:root {
+  /* Encre — fond profond, calme */
+  --ink-950: #05080f;
+  --ink-900: #080d18;
+  --ink-850: #0b1222;
+  --ink-800: #101a2e;
+  --ink-700: #1a2640;
+
+  /* Texte */
+  --text-1: #e9eef6;
+  --text-2: rgba(222, 231, 244, 0.7);
+  --text-3: rgba(208, 220, 238, 0.48);
+  --text-4: rgba(208, 220, 238, 0.3);
+
+  /* Accents */
+  --lagoon: #86ded1;          /* accent principal : sarcelle douce */
+  --lagoon-strong: #5cc7b8;
+  --lagoon-ink: #062520;
+  --iris: #8e9cf5;            /* lueur secondaire */
+  --amber: #f1c27d;
+  --rose: #f39b9b;
+  --mint: #93dfa8;
+  --sky: #8cc4f5;
+
+  /* Verre */
+  --glass-1: rgba(148, 178, 222, 0.055);
+  --glass-2: rgba(148, 178, 222, 0.085);
+  --glass-3: rgba(160, 190, 232, 0.12);
+  --glass-solid: rgba(13, 20, 36, 0.78);
+  --hairline: rgba(190, 212, 245, 0.1);
+  --hairline-strong: rgba(190, 212, 245, 0.17);
+  --highlight: inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  --blur: blur(22px) saturate(140%);
+
+  /* Ombres douces superposées */
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.18), 0 4px 14px -6px rgba(0, 0, 0, 0.35);
+  --shadow-2: 0 2px 4px rgba(0, 0, 0, 0.14), 0 18px 40px -16px rgba(0, 0, 0, 0.55);
+  --shadow-3: 0 4px 10px rgba(0, 0, 0, 0.18), 0 40px 90px -30px rgba(0, 0, 0, 0.75);
+
+  /* Rayons */
+  --r-xs: 6px;
+  --r-sm: 9px;
+  --r-md: 12px;
+  --r-lg: 18px;
+  --r-xl: 24px;
+  --r-pill: 999px;
+
+  /* Espacements (base 4) */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 20px;
+  --s-6: 24px;
+  --s-8: 32px;
+  --s-10: 40px;
+  --s-12: 48px;
+  --s-16: 64px;
+
+  /* Typographie */
+  --font-sans: 'Geist', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, 'Cascadia Mono', monospace;
+  --font-display: 'Instrument Serif', 'Iowan Old Style', Georgia, serif;
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.8125rem;
+  --fs-md: 0.875rem;
+  --fs-lg: 1rem;
+  --fs-xl: 1.25rem;
+  --fs-2xl: 1.75rem;
+  --fs-3xl: 2.5rem;
+
+  /* Mouvement */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --d-fast: 140ms;
+  --d-mid: 220ms;
+
+  --focus-ring: 0 0 0 2px var(--ink-900), 0 0 0 4px rgba(134, 222, 209, 0.7);
+
+  /* Couches */
+  --z-sticky: 10;
+  --z-popover: 40;
+  --z-modal: 60;
+  --z-toast: 80;
+}
